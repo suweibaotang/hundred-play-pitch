@@ -1,0 +1,4 @@
+Name: ECHO
+Hook: Every move you make, a ghost replays it three seconds later — your best teammate is your own past self.
+Core loop: In the first 30 seconds you run, jump, and flip switches while your ghost holds doors and presses plates you can't reach alone.
+Why replay: Each level shuffles the ghost's delay, so one extra second changes every solution — and a daily seed remixes all 30 levels.
